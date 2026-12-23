@@ -1,0 +1,52 @@
+/* styles.css for the injected panel */
+.oc-personal-panel {
+  position: fixed;
+  right: 12px;
+  top: 80px;
+  width: 460px;
+  max-height: 65vh;
+  overflow: auto;
+  background: #f8fcff;
+  border: 1px solid #0a3b57;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  z-index: 2147483647 !important;
+  padding: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  color: #073147;
+}
+
+.oc-personal-panel h3 {
+  margin: 0 0 8px 0;
+  font-size: 15px;
+  color: #022E4A;
+}
+
+.oc-personal-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.oc-personal-table th,
+.oc-personal-table td {
+  padding: 6px 6px;
+  text-align: left;
+  border-bottom: 1px solid rgba(2,46,74,0.06);
+}
+
+.oc-toggle-btn {
+  position: fixed;
+  right: 12px;
+  top: 24px;
+  z-index: 2147483647 !important;
+  background: #022E4A;
+  color: #fff;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  font-family: Arial, Helvetica, sans-serif;
+}

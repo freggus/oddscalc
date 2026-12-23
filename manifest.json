@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "OddsChecker — Shots on Target Personal View",
+  "version": "1.0",
+  "description": "Reformats Player Shots On Target markets into a compact, player-grouped view.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["https://www.oddschecker.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://www.oddschecker.com/*"],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
